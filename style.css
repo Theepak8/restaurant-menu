@@ -1,0 +1,52 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 150px;
+    background-color: #f5f5f5;
+}
+h1 {
+    text-align: center;
+    padding: 20px;
+}
+.category {
+    padding: 30px;
+}
+
+.category h2 {
+    margin-bottom: 20px;
+}
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap:20px;
+}
+.menu-item {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.menu-item:hover {
+    transform: scale(1.05);
+}
+.menu-item img {
+    width: 60%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.price {
+    color: green;
+    font-weight: bold;
+}
+.starters {
+    background-color: #ffe5e5;
+}
+.main-course {
+    background-color: #e5f3ff;
+}
+.desserts {
+    background-color: #fff5cc;
+}
